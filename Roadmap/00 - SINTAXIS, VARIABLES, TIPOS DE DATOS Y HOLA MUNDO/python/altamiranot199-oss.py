@@ -23,3 +23,8 @@ my_straing = "Mis casos penales"
 my_other_straing = 'Mis otros casos penales'
 
 print("¡Hola, Python!")
+nombre = "Carlos"
+edad = 25
+
+print(f"Hola, me llamo {nombre} y tengo {edad} años.")
+
